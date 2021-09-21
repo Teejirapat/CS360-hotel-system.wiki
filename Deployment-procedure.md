@@ -1,38 +1,49 @@
-1.เชื่อมEC2
+### 1.เชื่อมต่อ EC2
+
 ![](https://github.com/Teejirapat/CS360-hotel-system/blob/main/Wiki_Image/step-deploy-hotel-system/1.JPG)
 
-2.check sudo update 
+### 2. check sudo update 
+
 ![](https://github.com/Teejirapat/CS360-hotel-system/blob/main/Wiki_Image/step-deploy-hotel-system/2.JPG)
 
-3.สร้างโฟลเดอร์webseviceและเข้าโฟรเดอร์websevice 
+### 3. สร้างโฟลเดอร์ websevice และ เข้าโฟลเดอร์ websevice 
+
 ![](https://github.com/Teejirapat/CS360-hotel-system/blob/main/Wiki_Image/step-deploy-hotel-system/3.JPG)
 
-4.sudo ติดตั้งเครื่องมือ git 
+### 4. sudo ติดตั้งเครื่องมือ git เวอร์ชันล่าสุด
+
 ![](https://github.com/Teejirapat/CS360-hotel-system/blob/main/Wiki_Image/step-deploy-hotel-system/4.JPG)
 
 
-5.sudoติดตั้งpython3 
+### 5. sudo ติดตั้ง python3 
+ 
 ![](https://github.com/Teejirapat/CS360-hotel-system/blob/main/Wiki_Image/step-deploy-hotel-system/4.5.JPG)
 
 
-6.git clone project 
+### 6. git clone project 
+
 ![](https://github.com/Teejirapat/CS360-hotel-system/blob/main/Wiki_Image/step-deploy-hotel-system/5.JPG)
 
-7.pip3 ติดตั้งflask และ libraryที่ใช้ในโค้ดต่างๆ 
+### 7. pip3 ติดตั้ง flask และ library ที่ต้องการใช้ในโค้ดต่างๆ 
+
 ![](https://github.com/Teejirapat/CS360-hotel-system/blob/main/Wiki_Image/step-deploy-hotel-system/6.JPG)
 
 
-8.คำสั่งexport FLASK_APP=servermain & 9. รัน flask run --hosy=0.0.0.0 
+### 8. คำสั่ง export FLASK_APP=servermain  &  9. รัน flask run --hosy = 0.0.0.0 
+
 ![](https://github.com/Teejirapat/CS360-hotel-system/blob/main/Wiki_Image/step-deploy-hotel-system/12.jpg)
 
-10.ช็คport จากรูปเว็บใช้ port(ip:5000)
+### 10. เช็ค port จากรูปเว็บใช้ port(ip:5000)
+
 ![](https://github.com/Teejirapat/CS360-hotel-system/blob/main/Wiki_Image/step-deploy-hotel-system/8.JPG)
 
 
-11.เพื่มTCP portเข้าไปในsecurity group inbound rules
+### 11. เพื่ม TCP port เข้าไปใน security group inbound rules
+
 ![](https://github.com/Teejirapat/CS360-hotel-system/blob/main/Wiki_Image/step-deploy-hotel-system/9.JPG)
 ![](https://github.com/Teejirapat/CS360-hotel-system/blob/main/Wiki_Image/step-deploy-hotel-system/10.JPG)
 
 
-12. เข้าเว็บไซต์ได้โดยเพิ่มport(ip:5000)เข้าไป
+### 12. เข้าเว็บไซต์ได้โดยการเพิ่ม port(ip:5000)เข้าไป
+
 ![](https://github.com/Teejirapat/CS360-hotel-system/blob/main/Wiki_Image/step-deploy-hotel-system/11.JPG)
