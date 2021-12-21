@@ -26,6 +26,22 @@ pip3 install flask pymongo requests bcrypt gevent WSGIServer qrcode libscrc
 
 ![](https://github.com/Teejirapat/CS360-hotel-system/blob/main/Wiki_Image/step-deploy-hotel-system/5.JPG)
 
+### 8.เข้าสู่ Directory file 
+cd CS360-hotel-system
+
+### 9.รัน Server main  
+python3 servermain.py
+
+### รัน Server Admin
+python3 serveradmin.py
+
+### 10. แก้ไข Security group rule โดยเซิฟเวอร์ main จะใช้ port 8082 และ Admin ใช้ port 9000
+![](/Users/doawwww/Desktop/hotel1.JPG)
+
+
+
+
+
 ### 8. pip3 ติดตั้ง flask และ library ที่ต้องการใช้ในโค้ดต่างๆ 
 
 ![](https://github.com/Teejirapat/CS360-hotel-system/blob/main/Wiki_Image/step-deploy-hotel-system/6.JPG)
