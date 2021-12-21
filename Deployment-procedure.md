@@ -31,7 +31,8 @@
 ### 8.เข้าสู่ Directory file 
 ใช้คำสั่ง cd CS360-hotel-system
 
-![](https://github.com/Teejirapat/CS360-hotel-system/blob/main/Wiki_Image/step-deploy-hotel-system/8.5.JPG)
+![](https://github.com/Teejirapat/CS360-hotel-system/blob/main/Wiki_Image/step-deploy-hotel-system/cd.jpg)
+
 
 ### 9.รัน Server main  
 ใช้คำสั่ง python3 servermain.py
