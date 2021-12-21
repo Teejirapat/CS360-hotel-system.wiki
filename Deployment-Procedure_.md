@@ -21,7 +21,7 @@
 ### 8.เข้าสู่ Directory file 
    ใช้คำสั่ง cd CS360-hotel-system
 
-###9.รัน Server main 
+### 9.รัน Server main 
    ใช้คำสั่ง python3 servermain.py
 
 ### รัน Server Admin 
