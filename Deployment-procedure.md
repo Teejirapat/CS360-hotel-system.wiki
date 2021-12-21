@@ -36,10 +36,13 @@ python3 servermain.py
 python3 serveradmin.py
 
 ### 10. แก้ไข Security group rule โดยเซิฟเวอร์ main จะใช้ port 8082 และ Admin ใช้ port 9000
+![](https://github.com/Teejirapat/CS360-hotel-system/blob/main/Wiki_Image/step-deploy-hotel-system/13.JPG)
 
 ### 11. ทำการ copy Public addr เพื่อนำไปใช้ในการเข้าสู่หน้า web site
 
 ### 12. Deploy เสร็จสิ้น
+
+
 
 ### 8. pip3 ติดตั้ง flask และ library ที่ต้องการใช้ในโค้ดต่างๆ 
 
