@@ -6,11 +6,11 @@
 
 ![](https://github.com/Teejirapat/CS360-hotel-system/blob/main/Wiki_Image/step-deploy-hotel-system/2.JPG)
 
-### 3. สร้างโฟลเดอร์ webservice และ เข้าโฟลเดอร์ websevice 
+### 3. สร้างโฟลเดอร์ webservice และ เข้าโฟลเดอร์ webservice 
 
 ![](https://github.com/Teejirapat/CS360-hotel-system/blob/main/Wiki_Image/step-deploy-hotel-system/3.JPG)
 
-### 4. sudo ติดตั้งเครื่องมือ git เวอร์ชันล่าสุด
+### 4. sudo ติดตั้งเครื่องมือ git ให้เป็นเวอร์ชันล่าสุด
 
 ![](https://github.com/Teejirapat/CS360-hotel-system/blob/main/Wiki_Image/step-deploy-hotel-system/4.JPG)
 
@@ -19,7 +19,7 @@
  
 ![](https://github.com/Teejirapat/CS360-hotel-system/blob/main/Wiki_Image/step-deploy-hotel-system/4.5.JPG)
 
-### 6. ติดตั้ง Library Python3 
+### 6. ติดตั้ง Library Python3
 pip3 install flask pymongo requests bcrypt gevent WSGIServer qrcode libscrc
 
 ### 7. git clone project จาก https://github.com/Teejirapat/CS360-hotel-system.git ลงเครื่อง
@@ -36,11 +36,6 @@ python3 servermain.py
 python3 serveradmin.py
 
 ### 10. แก้ไข Security group rule โดยเซิฟเวอร์ main จะใช้ port 8082 และ Admin ใช้ port 9000
-
-
-
-
-
 
 ### 8. pip3 ติดตั้ง flask และ library ที่ต้องการใช้ในโค้ดต่างๆ 
 
