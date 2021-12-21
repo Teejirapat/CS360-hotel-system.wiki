@@ -29,13 +29,15 @@
 ![](https://github.com/Teejirapat/CS360-hotel-system/blob/main/Wiki_Image/step-deploy-hotel-system/5.JPG)
 
 ### 8.เข้าสู่ Directory file 
-cd CS360-hotel-system
+ใช้คำสั่ง cd CS360-hotel-system
+
+![](https://github.com/Teejirapat/CS360-hotel-system/blob/main/Wiki_Image/step-deploy-hotel-system/8.5.JPG)
 
 ### 9.รัน Server main  
-python3 servermain.py
+ใช้คำสั่ง python3 servermain.py
 
 ### รัน Server Admin
-python3 serveradmin.py
+ใช้คำสั่ง python3 serveradmin.py
 
 ### 10. แก้ไข Security group rule โดยเซิฟเวอร์ main จะใช้ port 8082 และ Admin ใช้ port 9000
 ![](https://github.com/Teejirapat/CS360-hotel-system/blob/main/Wiki_Image/step-deploy-hotel-system/13.JPG)
