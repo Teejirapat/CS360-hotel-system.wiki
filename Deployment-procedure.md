@@ -37,6 +37,7 @@ python3 serveradmin.py
 
 ### 10. แก้ไข Security group rule โดยเซิฟเวอร์ main จะใช้ port 8082 และ Admin ใช้ port 9000
 ![](https://github.com/Teejirapat/CS360-hotel-system/blob/main/Wiki_Image/step-deploy-hotel-system/13.JPG)
+![](https://github.com/Teejirapat/CS360-hotel-system/blob/main/Wiki_Image/step-deploy-hotel-system/10.5.JPG)
 
 ### 11. ทำการ copy Public addr เพื่อนำไปใช้ในการเข้าสู่หน้า web site
 ![](https://github.com/Teejirapat/CS360-hotel-system/blob/main/Wiki_Image/step-deploy-hotel-system/11.5.png)
