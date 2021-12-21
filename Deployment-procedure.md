@@ -42,7 +42,7 @@ python3 serveradmin.py
 ![](https://github.com/Teejirapat/CS360-hotel-system/blob/main/Wiki_Image/step-deploy-hotel-system/11.5.png)
 
 ### 12. Deploy เสร็จสิ้น
-
+![](https://github.com/Teejirapat/CS360-hotel-system/blob/main/Wiki_Image/step-deploy-hotel-system/12.5.png)
 
 
 
