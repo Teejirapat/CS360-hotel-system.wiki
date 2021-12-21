@@ -22,7 +22,7 @@
 ### 6. ติดตั้ง Library Python3
 ใช้คำสั่ง pip3 install flask pymongo requests bcrypt gevent WSGIServer qrcode libscrc
 
-![](https://github.com/Teejirapat/CS360-hotel-system/blob/main/Wiki_Image/step-deploy-hotel-system/ins.jpg)
+![](https://github.com/Teejirapat/CS360-hotel-system/blob/main/Wiki_Image/step-deploy-hotel-system/6..JPG)
 
 ### 7. git clone project จาก https://github.com/Teejirapat/CS360-hotel-system.git ลงเครื่อง
 
