@@ -19,17 +19,18 @@
  
 ![](https://github.com/Teejirapat/CS360-hotel-system/blob/main/Wiki_Image/step-deploy-hotel-system/4.5.JPG)
 
+### 6. ติดตั้ง Library Python3 : pip3 install flask pymongo requests bcrypt gevent WSGIServer qrcode libscrc
 
-### 6. git clone project 
+### 7. git clone project 
 
 ![](https://github.com/Teejirapat/CS360-hotel-system/blob/main/Wiki_Image/step-deploy-hotel-system/5.JPG)
 
-### 7. pip3 ติดตั้ง flask และ library ที่ต้องการใช้ในโค้ดต่างๆ 
+### 8. pip3 ติดตั้ง flask และ library ที่ต้องการใช้ในโค้ดต่างๆ 
 
 ![](https://github.com/Teejirapat/CS360-hotel-system/blob/main/Wiki_Image/step-deploy-hotel-system/6.JPG)
 
 
-### 8. คำสั่ง export FLASK_APP=servermain  &  9. รัน flask run --hosy = 0.0.0.0 
+### 9. คำสั่ง export FLASK_APP=servermain  &  9. รัน flask run --hosy = 0.0.0.0 
 
 ![](https://github.com/Teejirapat/CS360-hotel-system/blob/main/Wiki_Image/step-deploy-hotel-system/12.jpg)
 
