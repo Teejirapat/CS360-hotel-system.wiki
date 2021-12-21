@@ -20,7 +20,7 @@
 ![](https://github.com/Teejirapat/CS360-hotel-system/blob/main/Wiki_Image/step-deploy-hotel-system/4.5.JPG)
 
 ### 6. ติดตั้ง Library Python3 
-## pip3 install flask pymongo requests bcrypt gevent WSGIServer qrcode libscrc
+pip3 install flask pymongo requests bcrypt gevent WSGIServer qrcode libscrc
 
 ### 7. git clone project 
 
