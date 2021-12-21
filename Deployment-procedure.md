@@ -50,28 +50,3 @@
 ### 12. Deploy เสร็จสิ้น
 ![](https://github.com/Teejirapat/CS360-hotel-system/blob/main/Wiki_Image/step-deploy-hotel-system/12.5.png)
 
-
-
-### 8. pip3 ติดตั้ง flask และ library ที่ต้องการใช้ในโค้ดต่างๆ 
-
-![](https://github.com/Teejirapat/CS360-hotel-system/blob/main/Wiki_Image/step-deploy-hotel-system/6.JPG)
-
-
-### 9. คำสั่ง export FLASK_APP=servermain  &  9. รัน flask run --host = 0.0.0.0 
-
-![](https://github.com/Teejirapat/CS360-hotel-system/blob/main/Wiki_Image/step-deploy-hotel-system/12.jpg)
-
-### 10. เช็ค port จากรูปเว็บใช้ port(ip:5000)
-
-![](https://github.com/Teejirapat/CS360-hotel-system/blob/main/Wiki_Image/step-deploy-hotel-system/8.JPG)
-
-
-### 11. เพื่ม TCP port เข้าไปใน security group inbound rules
-
-![](https://github.com/Teejirapat/CS360-hotel-system/blob/main/Wiki_Image/step-deploy-hotel-system/9.JPG)
-![](https://github.com/Teejirapat/CS360-hotel-system/blob/main/Wiki_Image/step-deploy-hotel-system/10.5.JPG)
-
-
-### 12. เข้าเว็บไซต์ได้โดยการเพิ่ม port(ip:5000)เข้าไป
-
-![](https://github.com/Teejirapat/CS360-hotel-system/blob/main/Wiki_Image/step-deploy-hotel-system/11.JPG)
