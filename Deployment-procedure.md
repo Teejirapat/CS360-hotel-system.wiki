@@ -2,11 +2,11 @@
 
 ![](https://github.com/Teejirapat/CS360-hotel-system/blob/main/Wiki_Image/step-deploy-hotel-system/1.JPG)
 
-### 2. check sudo update 
+### 2. check sudo update
 
 ![](https://github.com/Teejirapat/CS360-hotel-system/blob/main/Wiki_Image/step-deploy-hotel-system/2.JPG)
 
-### 3. สร้างโฟลเดอร์ websevice และ เข้าโฟลเดอร์ websevice 
+### 3. สร้างโฟลเดอร์ webservice และ เข้าโฟลเดอร์ websevice 
 
 ![](https://github.com/Teejirapat/CS360-hotel-system/blob/main/Wiki_Image/step-deploy-hotel-system/3.JPG)
 
@@ -22,7 +22,7 @@
 ### 6. ติดตั้ง Library Python3 
 pip3 install flask pymongo requests bcrypt gevent WSGIServer qrcode libscrc
 
-### 7. git clone project นำลงเครื่อง
+### 7. git clone project จาก https://github.com/Teejirapat/CS360-hotel-system.git ลงเครื่อง
 
 ![](https://github.com/Teejirapat/CS360-hotel-system/blob/main/Wiki_Image/step-deploy-hotel-system/5.JPG)
 
@@ -47,7 +47,7 @@ python3 serveradmin.py
 ![](https://github.com/Teejirapat/CS360-hotel-system/blob/main/Wiki_Image/step-deploy-hotel-system/6.JPG)
 
 
-### 9. คำสั่ง export FLASK_APP=servermain  &  9. รัน flask run --hosy = 0.0.0.0 
+### 9. คำสั่ง export FLASK_APP=servermain  &  9. รัน flask run --host = 0.0.0.0 
 
 ![](https://github.com/Teejirapat/CS360-hotel-system/blob/main/Wiki_Image/step-deploy-hotel-system/12.jpg)
 
