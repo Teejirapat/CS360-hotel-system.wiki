@@ -36,7 +36,7 @@ python3 servermain.py
 python3 serveradmin.py
 
 ### 10. แก้ไข Security group rule โดยเซิฟเวอร์ main จะใช้ port 8082 และ Admin ใช้ port 9000
-![](/Users/doawwww/Desktop/hotel1.JPG)
+
 
 
 
