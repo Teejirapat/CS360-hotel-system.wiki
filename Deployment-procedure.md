@@ -64,7 +64,7 @@ python3 serveradmin.py
 ### 11. เพื่ม TCP port เข้าไปใน security group inbound rules
 
 ![](https://github.com/Teejirapat/CS360-hotel-system/blob/main/Wiki_Image/step-deploy-hotel-system/9.JPG)
-![](https://github.com/Teejirapat/CS360-hotel-system/blob/main/Wiki_Image/step-deploy-hotel-system/10.JPG)
+![](https://github.com/Teejirapat/CS360-hotel-system/blob/main/Wiki_Image/step-deploy-hotel-system/10.5.JPG)
 
 
 ### 12. เข้าเว็บไซต์ได้โดยการเพิ่ม port(ip:5000)เข้าไป
