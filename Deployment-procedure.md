@@ -36,6 +36,7 @@
 
 ### 9.รัน Server main  
 ใช้คำสั่ง python3 servermain.py
+![](https://github.com/Teejirapat/CS360-hotel-system/blob/main/Wiki_Image/step-deploy-hotel-system/messageImage_1640084955953.jpg)
 
 ### รัน Server Admin
 ใช้คำสั่ง python3 serveradmin.py
